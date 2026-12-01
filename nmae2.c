@@ -2,5 +2,6 @@
 
 int main (void)
 {
+    scanf("what's your name?")
     printf("Prince saini");
 }
