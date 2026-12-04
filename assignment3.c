@@ -2,13 +2,13 @@
 int main () {
     float num1 ,num2, result;
     char operator;
-    printf("choose the following NO1: \n");
+    printf("choose the following NO1: ");
     scanf("%f", &num1);
 
-    printf("choose the following NO2: \n");
+    printf("choose the following NO2: ");
     scanf("%f", &num2);
 
-    printf("choose the following opration:");
+    printf("choose the following opration: ");
     scanf(" %c", &operator);
 
     switch (operator) {
